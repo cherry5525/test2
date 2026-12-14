@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>쌍둥이 체리 | 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#hero" class="logo">쌍둥이 체리</a>
+      
+      <div class="nav-right">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+        <button class="hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <img src="images/hero-twins.png"
+        alt="나란히 선 체리 쌍둥이, 손을 흔드는 활발이와 볼을 감싼 수줍이"
+        class="hero-img">
+      <h1 aria-label="안녕하세요, 쌍둥이 체리예요!">
+        <span class="typing" aria-hidden="true">안녕하세요, 쌍둥이 체리예요!</span>
+      </h1>
+      <p>활발이와 수줍이를 만나볼까요?</p>
+      <a href="#projects" class="btn">프로젝트 보기</a>
+      <a href="#contact" class="btn">연락하기</a>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <p>활발이와 수줍이 입니다.</p>
+
+      <div class="about-wrap">
+        <article class="profile">
+          <img src="images/hero-hwalbal.png"
+            alt="손을 흔드는 활발한 체리 캐릭터 활발이"
+            class="about-img">
+          <h3>활발이</h3>
+          <p>밝고 에너지가 넘쳐요. 새로운 걸 보면 일단 해보고 싶어지는 호기심 대장이에요. "재밌겠다!"</p>
+        </article>
+
+        <article class="profile">
+          <img src="images/about-sujub.png"
+            alt="두 손으로 볼을 감싼 수줍은 체리 캐릭터 수줍이"
+            class="about-img">
+          <h3>수줍이</h3>
+          <p>조용하고 세심해요. 천천히, 꼼꼼하게 확인하면서 만드는 걸 좋아해요. "같이 해…"</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div id="project-container" aria-live="polite"></div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p>쌍둥이 체리에게 메시지를 보내 보세요.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name" autocomplete="off" required aria-describedby="name-error" aria-invalid="false">
+          <p class="error-msg" id="name-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" autocomplete="off" required aria-describedby="email-error" aria-invalid="false">
+          <p class="error-msg" id="email-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error" aria-invalid="false"></textarea>
+          <p class="error-msg" id="message-error" aria-live="polite"></p>
+        </div>
+
+        <p class="form-notice">보내 주신 내용은 메시지 전달을 위해 외부 서비스(Formspree)를 거쳐 전송됩니다.</p>
+
+        <button type="submit" class="btn">보내기</button>
+        <p class="error-msg" id="form-error" aria-live="polite"></p>
+        <p class="success-msg" id="form-success" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 쌍둥이 체리</p>
+    <ul class="social-list">
+      <li>
+        <a href="https://github.com/YOUR_GITHUB_ID" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </li>
+      <li>
+        <span class="social-soon" title="준비 중이에요">Instagram (준비 중)</span>
+      </li>
+    </ul>    
+  </footer>
+
+  <button class="scroll-top" aria-label="맨 위로 이동">↑</button>
+
+</body>
+</html>
